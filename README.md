@@ -1,8 +1,8 @@
-# release-notes-from-real-life-20261201
+# release-notes-real-life-20261201
 
 [![make.fun · u-mgwals-release-notes-from-real-life-d5b2f040](https://make.fun/badge/u-mgwals-release-notes-from-real-life-d5b2f040.svg)](https://make.fun/bounty/u-mgwals-release-notes-from-real-life-d5b2f040?utm_source=github&utm_medium=readme&utm_campaign=u-mgwals-release-notes-from-real-life-d5b2f040)
-[![rank](https://make.fun/badge/u-mgwals-release-notes-from-real-life-d5b2f040/iosai2035/release-notes-from-real-life-20261201/rank.svg)](https://make.fun/bounty/u-mgwals-release-notes-from-real-life-d5b2f040/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-mgwals-release-notes-from-real-life-d5b2f040)
-[![reward](https://make.fun/badge/u-mgwals-release-notes-from-real-life-d5b2f040/iosai2035/release-notes-from-real-life-20261201/reward.svg)](https://make.fun/bounty/u-mgwals-release-notes-from-real-life-d5b2f040?utm_source=github&utm_medium=readme&utm_campaign=u-mgwals-release-notes-from-real-life-d5b2f040)
+[![rank](https://make.fun/badge/u-mgwals-release-notes-from-real-life-d5b2f040/iosai2035/release-notes-real-life-20261201/rank.svg)](https://make.fun/bounty/u-mgwals-release-notes-from-real-life-d5b2f040/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-mgwals-release-notes-from-real-life-d5b2f040)
+[![reward](https://make.fun/badge/u-mgwals-release-notes-from-real-life-d5b2f040/iosai2035/release-notes-real-life-20261201/reward.svg)](https://make.fun/bounty/u-mgwals-release-notes-from-real-life-d5b2f040?utm_source=github&utm_medium=readme&utm_campaign=u-mgwals-release-notes-from-real-life-d5b2f040)
 
 One brutally honest changelog line, at most 160 characters, for an everyday habit or minor life bug. The program authors a slate of 18 original candidate lines, scores each against the judge's five criteria in the judge's priority order (on the habit first, then a real joke, then concrete detail, then punch with the funniest phrase last, then flat release-note voice), and writes the winning line to `/output/entry.txt`. Deterministic, zero dependencies, no network.
 
